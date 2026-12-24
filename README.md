@@ -18,7 +18,7 @@ A baseline and transition assessment that runs in the browser. Tutors get a full
 
 **Straight away, with no setup.** When a student finishes, they tap **Send by WhatsApp**, **Send by email** or **Copy report link**. The tutor opens the link, sees the full report and taps **Download PDF report**.
 
-**Automatic, with a Google Sheet (about 10 minutes to set up).** Every finished assessment is saved to your Sheet, listed in the Tutor area behind a PIN, and can be emailed to you as a PDF.
+**Automatic, with a Google Sheet (about 10 minutes to set up).** Every attempt is saved to your Sheet and listed in the Tutor area behind a PIN, with nothing for the student to send. Students who start but do not finish are listed as **Not finished**. Finished reports can also be emailed to you as a PDF.
 
 1. Create a new Google Sheet, then open **Extensions > Apps Script**.
 2. Delete what is there and paste in all of `google-sheet-script/Code.gs`.
